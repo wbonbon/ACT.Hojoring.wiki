@@ -1,4 +1,5 @@
 本家OBSをXIVLogで使う方法
+
 まず↓をいれます
 
 [https://obsproject.com/download](https://obsproject.com/download)
